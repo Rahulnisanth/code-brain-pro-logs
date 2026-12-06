@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-06",
+  "syncedAt": "2026-12-06T08:37:32.037Z",
+  "eventCount": 11,
+  "syncedEventCount": 11,
+  "truncated": false,
+  "events": [
+    {
+      "eventId": "d76497e7-fd18-459c-ad55-417c5a226aa8",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/service/attendance_scanner_launcher.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:22:03.829Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "2af2b455-6eaf-4c47-bbb6-12b1373d3db4"
+    },
+    {
+      "eventId": "5335ba46-9423-4271-9bd4-20e7e0cd2956",
+      "type": "edit",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/service/attendance_scanner_launcher.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:22:05.398Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "2af2b455-6eaf-4c47-bbb6-12b1373d3db4"
+    },
+    {
+      "eventId": "73fa0bcb-db2e-497e-aff0-030cefc2dd22",
+      "type": "edit",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/service/attendance_scanner_launcher.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:22:05.555Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "2af2b455-6eaf-4c47-bbb6-12b1373d3db4"
+    },
+    {
+      "eventId": "193e6f92-79d1-4d00-8584-8eb1ad0aefa4",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/unused-messages-file.json",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:22:36.758Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "json",
+      "sessionId": "2af2b455-6eaf-4c47-bbb6-12b1373d3db4"
+    },
+    {
+      "eventId": "064b476a-a52c-4f58-b26d-82de896ddecd",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/service/attendance_scanner_launcher.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:22:38.116Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "2af2b455-6eaf-4c47-bbb6-12b1373d3db4"
+    },
+    {
+      "eventId": "fc66cf8e-e327-4801-8ee5-bceb574fb9c4",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/widgets/scan_result_actions.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:56:18.039Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "b96a6ecd-d79a-42ac-a961-1204fd68fb62"
+    },
+    {
+      "eventId": "db489296-391e-47df-966d-7fda66ca3049",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/widgets/scan_status_dialog.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:56:28.161Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "b96a6ecd-d79a-42ac-a961-1204fd68fb62"
+    },
+    {
+      "eventId": "99c49377-e253-4855-8515-86bb83cae05d",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/attendance_scanner/presentation/widgets/ticket_card.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T05:56:44.092Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "b96a6ecd-d79a-42ac-a961-1204fd68fb62"
+    },
+    {
+      "eventId": "b30ad64c-0112-49bf-b2b5-84117c03bdcf",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/config/app_secrets.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T08:14:34.555Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "f72add01-04b8-4978-abbc-36433246c28b"
+    },
+    {
+      "eventId": "7c314a60-6b82-40e6-8474-2ae7c44dcf62",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/config/app_urls.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T08:14:37.715Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "f72add01-04b8-4978-abbc-36433246c28b"
+    },
+    {
+      "eventId": "52a44e26-4e81-4433-9b24-0c2b50dad7cb",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/app/bootstrap/app_runner.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-06T08:15:09.162Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "f72add01-04b8-4978-abbc-36433246c28b"
+    }
+  ]
+}
