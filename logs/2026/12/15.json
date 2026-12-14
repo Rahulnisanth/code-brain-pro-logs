@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-15",
+  "syncedAt": "2026-12-14T21:59:40.068Z",
+  "eventCount": 4,
+  "syncedEventCount": 4,
+  "truncated": false,
+  "events": [
+    {
+      "eventId": "dfc3aed0-c28d-4cd2-a13b-87b66e11ba99",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/more_options/presentation/screens/more_options_screen.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-14T18:30:17.118Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "d705ac16-c173-49f4-a2d6-f0951bd2db8b"
+    },
+    {
+      "eventId": "4658afe5-217e-43fd-adff-629ac30d5211",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/scanning/data/mappers/scanning_mapper.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-14T18:30:22.284Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "d705ac16-c173-49f4-a2d6-f0951bd2db8b"
+    },
+    {
+      "eventId": "d1a069fb-f5e2-4e92-a5be-943e857849d7",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/scanning/data/repositories/scanning_repository_impl.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-14T18:30:27.407Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "d705ac16-c173-49f4-a2d6-f0951bd2db8b"
+    },
+    {
+      "eventId": "500a9765-cff4-4bde-a6c9-9590febdcfed",
+      "type": "focus",
+      "filePath": "/Users/rahulnisanth/Developer/AOL/Teacher-App/lib/src/feature/scanning/domain/entities/published_sessions.dart",
+      "repoRoot": "/Users/rahulnisanth/Developer/AOL/Teacher-App",
+      "repoName": "AOL-Teacher",
+      "timestamp": "2026-12-14T18:30:36.416Z",
+      "linesAdded": 0,
+      "linesRemoved": 0,
+      "languageId": "dart",
+      "sessionId": "d705ac16-c173-49f4-a2d6-f0951bd2db8b"
+    }
+  ]
+}
